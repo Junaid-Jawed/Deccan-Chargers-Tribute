@@ -1250,6 +1250,31 @@
             overflow: hidden !important;
             background-color: #050510;
         }
+        #loader-matrix {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: #050510;
+            z-index: 9999999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 0.8s ease-out;
+        }
+
+        .loader-text {
+            font-family: 'Tanker', sans-serif;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 32px;
+            letter-spacing: 6px;
+            animation: pulse 1.2s infinite alternate;
+        }
+        @keyframes pulse {
+            0% { opacity: 0.2; }
+            100% { opacity: 1; }
+        }
     </style>
 </head>
 <body>
@@ -1798,6 +1823,9 @@
         This Website requires a dedicated GPU and a proper spatial viewport.
         Return with a desktop, laptop, or tablet. Mobile devices will not survive this render.
     </p>
+</div>
+<div id="loader-matrix">
+    <div class="loader-text">Loading...</div>
 </div>
 <canvas></canvas>
 </body>

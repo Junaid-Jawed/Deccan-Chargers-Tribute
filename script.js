@@ -984,3 +984,11 @@ function tick(){
       renderer.render(scene, camera);
 }
 tick();
+
+window.addEventListener('load', () => {
+      const loader = document.getElementById('loader-matrix');
+      loader.style.opacity = '0';
+      setTimeout(() => {
+            loader.style.display = 'none';
+      }, 800);
+});
