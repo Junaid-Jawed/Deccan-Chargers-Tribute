@@ -840,6 +840,123 @@ t9.to('#soc-gm',{
 })
 t9.to({},{duration:5.35})
 
+//menu animations
+
+const menuToggle = document.getElementById('nav-home');
+const menuClose = document.querySelector('.menu-close'); 
+const pillars = document.querySelectorAll('.pillars'); 
+const links = document.querySelectorAll('.link');
+const menuContainer = document.querySelector('.menu-container'); 
+
+let menuIsOpen = false;
+const navTimeline = gsap.timeline({ paused: true });
+
+navTimeline.to(pillars, {
+      y: '0%',
+      duration: 0.8,
+      ease: 'power4.inOut',
+      stagger: 0.08
+});
+
+navTimeline.to(links, {
+      y: 0,
+      opacity: 1,
+      duration: 0.6,
+      stagger: 0.1,
+      ease: 'power3.out'
+}, '<0.3');
+navTimeline.to(menuClose,{
+      opacity:1
+},"<")
+navTimeline.set(menuClose,{pointerEvents:'auto'})
+
+
+menuToggle.addEventListener('click', () => {
+      if (!menuIsOpen) {
+            gsap.set(menuContainer, { pointerEvents: "auto" });
+
+            navTimeline.timeScale(1);
+            navTimeline.play();
+            menuIsOpen = true;
+      }
+});
+
+menuClose.addEventListener('click', () => {
+      if (menuIsOpen) {
+            const closeTimeline = gsap.timeline({
+                  onComplete: () => {
+                        gsap.set(menuContainer, { pointerEvents: "none" });
+                        gsap.set(pillars, { y: '-100%' });
+                        gsap.set(links, { y: 50 });
+                        navTimeline.pause(0);
+                        menuIsOpen = false;
+                        gsap.set(menuClose,{pointerEvents:'none'})
+                  }
+            });
+            closeTimeline.to(links, {
+                  y: -50,
+                  opacity: 0,
+                  duration: 0.4,
+                  stagger: 0.05,
+                  ease: 'power3.in'
+            });
+            closeTimeline.to(pillars, {
+                  y: '100%',
+                  duration: 0.8,
+                  ease: 'power4.inOut',
+                  stagger: 0.08
+            }, "<0.2");
+            closeTimeline.to(menuClose,{
+                  opacity:0
+            },0)
+      }
+});
+
+
+
+const linkTargets = [
+      { element: document.getElementById('link1'), target: '#sec-one' },
+      { element: document.getElementById('link2'), target: '#sec-three' }, 
+      { element: document.getElementById('link3'), target: '#sec-six' },   
+      { element: document.getElementById('link4'), target: '#sec-seven' }, 
+      { element: document.getElementById('link5'), target: '#sec-nine' }   
+];
+
+linkTargets.forEach((linkObj) => {
+      linkObj.element.addEventListener('click', () => {
+            if (menuIsOpen) {
+                  const closeTimeline = gsap.timeline({
+                        onComplete: () => {
+                              gsap.set(menuContainer, { pointerEvents: "none" });
+                              gsap.set(pillars, { y: '-100%' });
+                              gsap.set(links, { y: 50 });
+                              navTimeline.pause(0);
+                              menuIsOpen = false;
+                              gsap.to(window, {
+                                    duration: Math.abs(document.querySelector(linkObj.target).getBoundingClientRect().top) / 2800,
+                                    scrollTo: { y: linkObj.target, autoKill: true },
+                                    ease: "none" 
+                              });
+                        }
+                  });
+                  closeTimeline.to(links, {
+                        y: -50,
+                        opacity: 0,
+                        duration: 0.4,
+                        stagger: 0.05,
+                        ease: 'power3.in'
+                  });
+                  closeTimeline.to(pillars, {
+                        y: '100%',
+                        duration: 0.8,
+                        ease: 'power4.inOut',
+                        stagger: 0.08
+                  }, "<0.2");
+            }
+      });
+});
+
+
 
 
 

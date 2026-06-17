@@ -29,11 +29,12 @@
     <link href="https://api.fontshare.com/v2/css?f[]=khand@400&f[]=array@400&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollToPlugin.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
     <script>
           // use a script tag or an external JS file
           document.addEventListener("DOMContentLoaded", (event) => {
-                gsap.registerPlugin(ScrollTrigger)
+                gsap.registerPlugin(ScrollTrigger, ScrollToPlugin)
                 // gsap code here!
           });
 
@@ -293,7 +294,7 @@
             }
             .navbar-sections{
                 display:flex;
-                width:30vw;
+                width:9vw;
                 height:10vh;
                 justify-content: space-around;
                 align-items: center;
@@ -305,6 +306,8 @@
             }
             #nav-home{
                 color:rgba(255, 255, 255, 0.8);
+                pointer-events: auto;
+                z-index:166;
             }
             #blur-overlay-bottom{
                 position: absolute;
@@ -1275,6 +1278,70 @@
             0% { opacity: 0.2; }
             100% { opacity: 1; }
         }
+        .menu-container{
+            position: fixed;
+            top:0;
+            left:0;
+            width: 100vw;
+            height: 100vh;
+            pointer-events: none;
+            z-index:100;
+        }
+        .pillars-container{
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            z-index: 100;
+        }
+        .pillars{
+            height:100vh;
+            width:12.5vw;
+            top: 0;
+            left: 0;
+            backdrop-filter: blur(40px);
+            transform:translateY(-100%);
+            border-right: 1px solid rgba(255, 255, 255, 0.04);
+            box-shadow: inset 1px 0px 0px rgba(255, 255, 255, 0.02);
+        }
+        .content-container{
+            position: absolute;
+            width:100vw;
+            height: 100vh;
+            z-index:150;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        #link1,#link2,#link3,#link4,#link5{
+            font-size: 80px;
+            font-family: 'Big Shoulders', sans-serif;
+            color: rgba(255, 255, 255, 0.5);
+            transition: color 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+            transform: translateY(50px);
+            opacity: 0;
+        }
+        #link1:hover,#link2:hover,#link3:hover,#link4:hover,#link5:hover{
+            color: rgba(255, 255, 255, 1);
+            transition: color 0.2s ease-out;
+        }
+        .menu-close{
+            position: absolute;
+            right:0%;
+            top:5%;
+            width:10vw;
+            height:10vh;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+            pointer-events: none;
+            color:white;
+            opacity:0;
+            font-size: 32px;
+        }
     </style>
 </head>
 <body>
@@ -1381,10 +1448,28 @@
 <div class="navbar">
     <div class="website-name"></div>
     <div class="navbar-sections">
-        <div class="navbar-section-name" id="nav-home">HOME</div>
-        <div class="navbar-section-name">EXPLORE</div>
-        <div class="navbar-section-name">INFO</div>
-        <div class="navbar-section-name">CONTACT</div>
+        <div class="navbar-section-name" id="nav-home">MENU</div>
+        
+    </div>
+</div>
+<div class="menu-container">
+    <div class="pillars-container">
+        <div class="pillars" style="background-color: rgba(0, 0, 0, 0.190)"></div>
+        <div class="pillars" style="background-color: rgba(0, 0, 0, 0.20)"></div>
+        <div class="pillars" style="background-color: rgba(0, 0, 0, 0.30)"></div>
+        <div class="pillars" style="background-color: rgba(0, 0, 0, 0.40)"></div>
+        <div class="pillars" style="background-color: rgba(0, 0, 0, 0.30)"></div>
+        <div class="pillars" style="background-color: rgba(0, 0, 0, 0.20)"></div>
+        <div class="pillars" style="background-color: rgba(0, 0, 0, 0.15)"></div>
+        <div class="pillars" style="background-color: rgba(0, 0, 0, 0.10)"></div>
+    </div>
+    <div class="content-container">
+        <div class="menu-close">⛌</div>
+        <div class="link" id="link1">HOME</div>
+        <div class="link" id="link2">HALL OF FAME</div>
+        <div class="link" id="link3">BEST MATCHES</div>
+        <div class="link" id="link4">STADIUM</div>
+        <div class="link" id="link5">ABOUT ME</div>
     </div>
 </div>
 <div class="black-overlay-upper"></div>
@@ -1446,11 +1531,10 @@
         <div class="info-for-plate2">
             <div class="info-for-plate1-left">
                 <div class="info-for-plate1-left-heading">Rohit Sharma</div>
-                <div class="info-for-plate1-left-description">Gilly wasn't just our captain; he was the guy who made us believe we weren't a complete joke after that disastrous first season.
-                    I still get chills thinking about his 85 off 35 in the semi-final—it was pure,
-                    violent ball-striking that completely shattered Delhi's spirit. He didn't just wear the jersey;
-                    he completely redefined what it meant to be a Charger. Every time he stepped out to open the innings,
-                    you just knew something explosive and match-winning was about to happen. He single-handedly dragged a broken franchise from the absolute bottom of the table to lifting the trophy.</div>
+                <div class="info-for-plate1-left-description">Before the 'Hitman' legacy, there was the 21-year-old prodigy in dark blue and silver. While the spotlight often hit the 
+                    international heavyweights, real fans knew Rohit was the actual clutch engine of our 2009 title run. He was fearless in the middle order, anchoring brutal collapses and accelerating
+                    with an effortless elegance that felt lightyears ahead of his age. And nobody will ever forget the sheer, unadulterated madness of him taking a hat-trick against Mumbai with figures of 4 for 6.
+                    That raw, chaotic Deccan Chargers era of Rohit was a completely different breed of magic.</div>
             </div>
             <div class="info-for-plate1-right">
                 <div class="info-for-plate1-right-heading">Achievemnets</div>
@@ -1827,6 +1911,7 @@
 <div id="loader-matrix">
     <div class="loader-text">Loading...</div>
 </div>
+
 <canvas></canvas>
 </body>
 </html>
