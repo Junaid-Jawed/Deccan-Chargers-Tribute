@@ -189,10 +189,12 @@ gsap.to(pivotGrpMaxProultra$k.position,{
 //=========================================================================================================
 //=========================================Section 3 gsap magic============================================
 
+
+
 const adamImage=textureLoader.load('./assets/images/Carousel-bg/185144_imgupscaler.ai_General_2K.jpg')
 adamImage.colorSpace=T.SRGBColorSpace;
 const plate1=new T.Mesh(
-      new T.PlaneGeometry(2,2,2,2),
+      new T.PlaneGeometry(2,2,82,82),
       new T.MeshBasicMaterial({map:adamImage})
 )
 plate1.position.set(5.5,-4,0)
@@ -201,7 +203,7 @@ scene.add(plate1);
 const sharmaImage=textureLoader.load('./assets/images/Carousel-bg/sharma_1397995c_imgupscaler.ai_Enhancer_2K.jpg');
 sharmaImage.colorSpace=T.SRGBColorSpace;
 const plate2=new T.Mesh(
-      new T.PlaneGeometry(2,2,2,2),
+      new T.PlaneGeometry(2,2,82,82),
       new T.MeshBasicMaterial({map:sharmaImage})
 )
 plate2.position.set(5.5,-4,0)
@@ -210,7 +212,7 @@ scene.add(plate2);
 const steynImage=textureLoader.load('./assets/images/Carousel-bg/cricket-ind-rsa_2d8faf02-e95a-11e7-ad70-11504944e689_1639648438649.jpg')
 steynImage.colorSpace=T.SRGBColorSpace;
 const plate3=new T.Mesh(
-      new T.PlaneGeometry(2,2,2,2),
+      new T.PlaneGeometry(2,2,82,82),
       new T.MeshBasicMaterial({map:steynImage})
 )
 plate3.position.set(5.5,-4,0)
@@ -219,11 +221,101 @@ scene.add(plate3);
 const andrewImage=textureLoader.load('./assets/images/Carousel-bg/amdrew.jpg');
 andrewImage.colorSpace=T.SRGBColorSpace;
 const plate4=new T.Mesh(
-      new T.PlaneGeometry(2,2,2,2),
+      new T.PlaneGeometry(2,2,82,82),
       new T.MeshBasicMaterial({map:andrewImage})
 )
 plate4.position.set(5.5,-4,0)
 scene.add(plate4);
+
+
+
+let myUniforms = {
+      uTime: { value: 0 },
+      uMouse: { value: new T.Vector2(-1000, -1000) }, 
+      uClickTime: { value:0}
+};
+
+
+const allPlates = [plate1, plate2, plate3, plate4];
+
+// 3. The Shader Injection Loop
+allPlates.forEach((plate) => {
+      plate.material.onBeforeCompile = (shader) => {
+            shader.uniforms.uTime = myUniforms.uTime;
+            shader.uniforms.uMouse = myUniforms.uMouse;
+            shader.uniforms.uClickTime = myUniforms.uClickTime;
+            // 1. Vertex Shader
+            shader.vertexShader = shader.vertexShader.replace(
+                  '#include <common>',
+                  `
+            #include <common> 
+            uniform float uTime;
+            uniform vec2 uMouse;
+            uniform float uClickTime;
+            varying float vDisplacement; 
+            `
+            );
+
+            // 2. Vertex Shader
+            shader.vertexShader = shader.vertexShader.replace(
+                  '#include <begin_vertex>',
+                  `
+            #include <begin_vertex> 
+          
+            float dist = distance(uv, uMouse);
+            float damping = smoothstep(0.4, 0.0, dist);
+            float newDamp=1.0-smoothstep(0.0,2.0,uTime-uClickTime);
+           
+            float rawWave = sin(dist * 40.0 - uTime * 15.0);
+          
+            float pulse = rawWave * damping * 0.15 * newDamp;
+            
+            
+            transformed += normal * pulse;
+            
+            
+            vDisplacement = rawWave * damping;
+            `
+            );
+
+            // 3. Fragment Shader
+            shader.fragmentShader = shader.fragmentShader.replace(
+                  '#include <common>',
+                  `
+            #include <common>
+            varying float vDisplacement;
+            `
+            );
+
+            // 4. Fragment Shader
+            shader.fragmentShader = shader.fragmentShader.replace(
+                  '#include <color_fragment>',
+                  `
+            #include <color_fragment>
+            
+            
+            `
+            );
+      };
+})
+const raycaster = new T.Raycaster();
+const pointer = new T.Vector2();
+const newClock=new T.Clock()
+
+window.addEventListener('click', (event) => {
+      pointer.x = (event.clientX / window.innerWidth) * 2 - 1;
+      pointer.y = -(event.clientY / window.innerHeight) * 2 + 1;
+      raycaster.setFromCamera(pointer, camera);
+      const intersects = raycaster.intersectObjects(allPlates);
+
+      if (intersects.length > 0) {
+            myUniforms.uMouse.value.copy(intersects[0].uv);
+            myUniforms.uClickTime.value=newClock.getElapsedTime();
+      } else {
+            myUniforms.uMouse.value.set(-1000, -1000);
+      }
+});
+
 
 const t2=gsap.timeline({
       scrollTrigger:{
@@ -387,7 +479,7 @@ glbLoader.load(
             }
       },
       function(xhr) {
-            console.log(`⏳ LOADING GLB`);
+            console.log(` LOADING GLB`);
       },
       function(error) {
             console.error(" GLB FAILED!", error);
@@ -1070,12 +1162,13 @@ function stateChange(index){
       })
       infoCards[index].classList.add('active');
 }
-//------------------------------------------------------------------------------------
+//--------------------------------------------------------------------------------------
 
 
 function tick(){
       window.requestAnimationFrame(tick);
-      
+      const elapsedTime=newClock.getElapsedTime();
+      myUniforms.uTime.value=elapsedTime;
       if (!isDragging) {
             targetRotation -= autoRotateSpeed;
       }

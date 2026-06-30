@@ -11,7 +11,7 @@
             "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
           }
         }
-        
+
     </script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollTrigger.min.js"></script>
@@ -29,6 +29,7 @@
     <link href="https://api.fontshare.com/v2/css?f[]=khand@400&f[]=array@400&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollToPlugin.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&display=swap" rel="stylesheet">
     <script>
@@ -79,7 +80,7 @@
             position: fixed;
             top: 0;
             left:0;
-            
+
         }
         .carousel-bg {
             position: absolute;
@@ -92,7 +93,7 @@
             transform: scale(1.3) translateZ(0);
             will-change: opacity, transform;
             filter: brightness(0.4);
-            
+
 
         }
 
@@ -122,13 +123,13 @@
             position: relative;
             width: 100vw;
             height: 100vh;
-            z-index: 2; 
+            z-index: 2;
             pointer-events: none;
         }
 
         .black-overlay-lower {
             position: absolute;
-            bottom: 0; 
+            bottom: 0;
             left: 0;
             width: 100vw;
             height: 50vh;
@@ -143,7 +144,7 @@
             height: 20vh;
             backdrop-filter: blur(30px);
             -webkit-backdrop-filter: blur(30px);
-            
+
             -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%);
             mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%);
             pointer-events: none;
@@ -158,8 +159,8 @@
             margin-left: 4vw;
             z-index: 2;
             text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
-            
-            
+
+
         }
         /*.pattern-bg{*/
         /*    position: absolute;*/
@@ -181,8 +182,8 @@
             justify-content: center;
             align-items: center;
             z-index: 3;
-            
-                
+
+
                 background: rgba(255, 255, 255, 0.07);
                 backdrop-filter: blur(20px);
                 -webkit-backdrop-filter: blur(20px);
@@ -192,7 +193,7 @@
                         inset 0 10px 20px rgba(255, 255, 255, 0.05);
 
 
-                
+
                 border-image: linear-gradient(
                         135deg,
                         rgba(255, 255, 255, 0.3) 0%,
@@ -202,19 +203,19 @@
                 transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
             border-radius: 20px;
             color:rgba(255, 255, 255, 0.8);
-            
+
             font-size: 20px;
             font-family: 'Chubbo', sans-serif;
             font-weight: bold;
             }
 
-            
+
             .paint-logo{
                 position: absolute;
                 width:900px;
                 height:700px;
                 top:-200px;
-                
+
                 left:-150px;
                 transform: scale(0.5) rotateZ(10deg);
                 filter: brightness(0.8) contrast(1.2) drop-shadow(0px 10px 20px rgba(0,0,0,0.5));
@@ -228,8 +229,8 @@
                 height:40vh;
                 bottom:10px;
                 right:20px;
-                
-                
+
+
                 z-index: 3;
             }
             .info-nain{
@@ -240,12 +241,12 @@
                 opacity:0;
                 transition: opacity 0.8s cubic-bezier(0.25, 1, 0.5, 1);
                 will-change: opacity;
-                
+
             }
             .info-nain.active{
                 opacity: 1;
             }
-            
+
             .info-title{
                 position: absolute;
                 top:0;
@@ -257,7 +258,7 @@
                 font-family: 'Chillax', sans-serif;
                 font-weight: bold;
                 text-align: right;
-                
+
             }
             .info-info{
                 position: absolute;
@@ -280,10 +281,10 @@
                 justify-content: space-between;
                 border-bottom: 1px solid rgba(255, 255, 255, 0.6);
                 z-index:44 !important;
-                
+
             }
             .website-name{
-                
+
                 width:11vh;
                 height:11vh;
                 margin-left: 50px;
@@ -330,13 +331,13 @@
                 height:100%;
                 width:100%;
                 transform: scale(1.3);
-                
+
                 background-image: url("./assets/images/Carousel-bg/sec-two-3.png");
                 background-size: 150% 150%;
                 animation: plasmaDrift 20s ease-in-out infinite;
                 filter: blur(30px);
-                
-                
+
+
             }
             #team-intro{
                 position:absolute;
@@ -352,12 +353,12 @@
                 position:absolute;
                 top:35%;
                 left:calc(30vw - 10px);
-                width:70vw; 
-                height:200px; 
+                width:70vw;
+                height:200px;
                 font-size:120px;
                 font-family:'Chillax', sans-serif;
                 color:rgba(255, 255, 255, 0.9);
-                
+
             }
             .intro-line{
                 position: absolute;
@@ -375,7 +376,7 @@
                 left:0;
                 width:100%;
                 height:100vh;
-                
+
             }
             .main-text-wrapper{
                 position: absolute;
@@ -441,16 +442,16 @@
             }
             .main-intro-text{
                 width:40vw;
-                
+
             }
             #main-intro-text-heading{
                 font-family: 'Array', sans-serif;
                 color:rgba(255, 255, 255, 0.7);
                 font-size:70px;
-                
+
             }
             #main-intro-text-description{
-                font-family: 'Khand', sans-serif;   
+                font-family: 'Khand', sans-serif;
                 color:rgba(255, 255, 255, 0.4);
                 margin-top: 5px;
                 font-size: 20px;
@@ -459,7 +460,7 @@
             #sec-three{
                 overflow:hidden;
                 z-index: -3;
-                
+
             }
             .sec-three-bg{
                 position: absolute;
@@ -554,15 +555,15 @@
             right: 25px;
         }
         .info-for-plate1-left{
-            
-            
+
+
         }
         .info-for-plate1-left-heading{
             font-family: 'Chillax', sans-serif;
             font-size:90px;
             z-index:8 !important;
             color:rgba(255, 255, 255, 0.7);
-            
+
         }
         .info-for-plate1-left-description{
             font-family: 'Work Sans', sans-serif;
@@ -579,7 +580,7 @@
         .info-for-plate1-right-heading{
             font-family: 'Tanker', sans-serif ;
             color:rgba(255, 255, 255, 0.7);
-            font-size:50px; 
+            font-size:50px;
             border-bottom: 2px solid rgba(255, 255, 255, 0.6);
             margin-bottom: 5px;
         }
@@ -624,7 +625,7 @@
         }
             #sec-four{
                 pointer-events: none;
-                
+
                 overflow: hidden;
                 z-index: -2;
             }
@@ -636,7 +637,7 @@
             background-size: cover;
             filter:blur(30px) brightness(0.6);
             transform: scale(1.2);
-            
+
         }
         .sec4-blur-overlay{
             position: fixed;
@@ -659,7 +660,7 @@
             z-index: 10;
             display: flex;
             opacity: 0;
-            flex-direction: column;  
+            flex-direction: column;
             justify-content: center;
             align-items: flex-end;
             pointer-events: none;
@@ -723,8 +724,8 @@
             align-items: center;
             height:36vh;
             overflow: hidden;
-            
-            
+
+
         }
 
         .bg-score {
@@ -790,7 +791,7 @@
             height:100%;
             background-image: url('./assets/images/Carousel-bg/sec-two.png');
             background-size:150% 150%;
-            
+
             animation: plasmaDrift 20s ease-in-out infinite;
             filter: blur(30px) brightness(0.8);
             transform:scale(1.2);
@@ -801,7 +802,7 @@
             width: 100vw;
             height: 100vh;
             background: transparent;
-            
+
         }
 
         .vs-card {
@@ -949,7 +950,7 @@
             background-image: url('./assets/images/Carousel-bg/green-grass-horizon-blue-sky-large-field-green-young-grain-horizon-line-bright-blue-sky-116166103.webp');
             background-size:cover;
 
-            
+
             filter: blur(30px) brightness(0.9 );
             transform:scale(1.2);
 
@@ -958,7 +959,7 @@
             mask-image: linear-gradient(to right, rgba(0,0,0,1) 0%, rgba(0,0,0,0) 100%);
             left:0;
             z-index: 4;
-            
+
             background: rgba(0, 0, 0, 0.7);
             width:70vw;
             opacity:0;
@@ -988,7 +989,7 @@
             align-items: center;
             font-size:100px;
             padding-left: 10px;
-            
+
         }
         #parting-words1{
             font-family: "Work Sans", sens-serif;
@@ -1024,7 +1025,7 @@
             justify-content: center;
             align-items: center;
             z-index: 10;
-            
+
         }
 
         .dc-line {
@@ -1038,7 +1039,7 @@
             width: 0%;
             height: 2px;
             transform-origin: left;
-            
+
         }
 
         .dc-line-right {
@@ -1056,7 +1057,7 @@
             width: 0%;
             height: 2px;
             transform-origin: left;
-            
+
         }
 
         .dc-line-left {
@@ -1099,9 +1100,9 @@
             left:0;
             background: radial-gradient(
                     circle at 50% 0%,
-                    #111424 0%,  
-                    #07080E 50%,  
-                    #000000 100% 
+                    #111424 0%,
+                    #07080E 50%,
+                    #000000 100%
             );
             z-index: -11;
         }
@@ -1205,7 +1206,7 @@
             color: rgba(255, 255, 255, 0.4);
             transition: color 0.3s ease;
         }
-        
+
         .footer-text:hover {
             color: rgba(255, 255, 255, 0.8);
         }
@@ -1221,16 +1222,16 @@
             margin-left: auto;
             margin-right: 0;
         }
-        
+
         .sorry {
-            
+
             display: none;
             position: fixed;
             top: 0;
             left: 0;
             width: 100vw;
             height: 100vh;
-            background-color: #050510; 
+            background-color: #050510;
             z-index: 999999;
             flex-direction: column;
             justify-content: center;
@@ -1342,56 +1343,617 @@
             opacity:0;
             font-size: 32px;
         }
+        
+        #sec-ten {
+            position: relative;
+            width: 100vw;
+            height: auto;
+            background-color: #050510;
+            pointer-events: auto;
+            z-index: 35;
+            
+            display: flex;
+            flex-direction: column;
+            overflow: hidden; 
+        }
+
+        
+        .sec-ten-bg {
+            position: absolute;
+            top: -20%;
+            left: -10%;
+            width: 120%;
+            height: 140%;
+            background-image: url('./assets/images/Carousel-bg/gradient.png');
+            background-size: 150% 150%;
+            animation: plasmaDrift 20s ease-in-out infinite;
+            
+            filter: blur(90px) hue-rotate(140deg) brightness(0.35);
+            z-index: -1;
+            pointer-events: none;
+        }
+        .players-header-container{
+            width:100vw;
+            height:auto;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+            font-family: 'Chillax', sans-serif;
+            font-weight: 400 !important;
+        ;
+            font-size: 82px;
+            padding-bottom:0px;
+            margin-top:100px;
+            color:rgba(255, 255, 255, 0.9);
+        }
+        #player-search{
+            width:25vw;
+            background: transparent;
+            border-radius: 25px;
+            border:1px solid rgba(255, 255, 255, 0.07);
+            margin-left:65vw;
+            padding:15px;
+            font-family: 'Lexend', sans-serif;
+            color:rgba(255, 255, 255, 0.5);
+            font-size:18px;
+            
+        }
+       
+        #player-role-filter {
+            cursor: pointer;
+            background: transparent;
+            -webkit-appearance: none;
+            appearance: none;
+            text-align: center;
+            outline: none;
+            font-family: 'Lexend', sans-serif;
+            color:rgba(255, 255, 255, 0.5);
+            font-size: 18px;
+            padding:16px 5px;
+            border-radius: 25px;
+            margin-right:15px;
+            border:1px solid rgba(255, 255, 255, 0.07);
+            
+            
+            background-image: none; 
+            
+            z-index: 2;
+        }
+
+        
+
+        
+        #player-role-filter option {
+            background: transparent;
+            color: rgba(0,0,0,0.8);
+            border-radius: 20px;
+            
+            padding: 20px;
+            border: none;
+        }
+        .players-grid {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            gap: 80px; 
+            width: 100%;
+            overflow-x: auto;
+            padding: 80px 40px 120px 60px;
+            scroll-behavior: smooth;
+        }
+        
+        /* scrollbar */
+        .players-grid::-webkit-scrollbar {
+            height: 4px;
+        }
+        .players-grid::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .players-grid::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        /* --- THE EDITORIAL CARD --- */
+        .player-card {
+            flex: 0 0 auto;
+            width: 320px;
+            background: transparent;
+            border: none;
+            border-radius: 0; 
+            overflow: visible; 
+            
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            cursor: crosshair;
+            position: relative;
+        }
+
+        .player-card:hover {
+            transform: translateY(-30px);
+        }
+
+        .player-image-wrapper {
+            position: relative;
+            width: 100%;
+            height: 460px;
+            background-color: #020205;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .player-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(100%) contrast(1.3) brightness(0.6);
+            transition: filter 0.8s ease, transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .player-card:hover .player-image {
+            filter: grayscale(0%) contrast(1.1) brightness(0.9);
+            transform: scale(1.08); 
+        }
+
+        
+        .player-role-badge {
+            position: absolute;
+            top: 30px;
+            right: -15px; 
+            background: #F8F9FA;
+            color: #050510;
+            font-family: 'Satoshi', sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 10px 24px;
+            font-size: 10px;
+            letter-spacing: 5px;
+            transform: rotate(90deg) translateY(-100%);
+            transform-origin: top right;
+            border-radius: 0;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+            z-index: 5;
+        }
+
+        .player-info {
+            padding: 0;
+            position: relative;
+            margin-top: -80px; 
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            pointer-events: none; 
+        }
+
+        .player-name {
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 20px;
+        }
+
+        
+        .first-name {
+            font-family: 'Melodrama', serif !important;
+            font-size: 84px !important;
+            font-weight: 400;
+            color: #F8F9FA;
+            line-height: 0.75;
+            text-shadow: 0px 15px 40px rgba(0,0,0,0.9);
+            margin-left: -30px; 
+            white-space: nowrap;
+            transition: color 0.5s ease;
+        }
+
+        .player-card:hover .first-name {
+            color: #D11D27; 
+        }
+
+        .last-name {
+            font-family: 'Satoshi', sans-serif !important;
+            font-size: 13px !important;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 14px;
+            color: rgba(255, 255, 255, 0.6);
+            margin-top: 15px;
+            padding-left: 10px;
+            text-shadow: 0px 5px 15px rgba(0,0,0,0.8);
+        }
+
+        .player-details {
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            padding-top: 20px;
+            margin-top: 15px;
+            width: 75%; 
+        }
+
+        .player-years {
+            font-family: 'Satoshi', sans-serif !important;
+            font-size: 10px !important;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: rgba(255, 255, 255, 0.3) !important;
+        }
+
+        .player-stats {
+            font-family: 'Chillax', sans-serif !important;
+            font-size: 18px !important;
+            color: rgba(255, 255, 255, 0.9) !important;
+            line-height: 1.4;
+            margin-top: 12px !important;
+            text-shadow: 0 4px 15px rgba(0,0,0,0.8);
+        }
+        #sec-eleven {
+            position: relative;
+            width: 100vw;
+            min-height: 120vh;
+            height: auto;
+            background-color: #050510;
+            z-index: 15;
+            padding: 0px 0vw;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            pointer-events: auto;
+        }
+
+        .sec-eleven-bg {
+            position: absolute;
+            top: -20%;
+            left: -10%;
+            width: 120%;
+            height: 140%;
+            background-image: url('./assets/images/Carousel-bg/gradient.png');
+            background-size: 150% 150%;
+            animation: plasmaDrift 20s ease-in-out infinite;
+            filter: blur(90px) hue-rotate(260deg) brightness(0.45);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .eleven-wrapper {
+            width: 100%;
+            max-width: 1920px;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .eleven-heading {
+            font-family: 'Chillax', sans-serif;
+            font-size: 80px;
+            margin-top: 90px;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 10px;
+        }
+
+        .eleven-heading-line {
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(90deg, rgba(255,255,255,0.6) 0%, rgba(255,255,255,0) 100%);
+            margin-top: 10px;
+        }
+
+        .store-grid {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            gap: 30px;
+            width: 100%;
+            overflow-x: auto;
+            padding: 20px 10px 40px 10px;
+            scroll-behavior: smooth;
+            margin-top: 50px;
+        }
+
+        .store-grid::-webkit-scrollbar {
+            height: 6px;
+        }
+        .store-grid::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.02);
+        }
+        .store-grid::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 3px;
+        }
+
+        .market-card {
+            flex: 0 0 auto;
+            width: 280px;
+            background:transparent;
+            /*backdrop-filter: blur(15px);*/
+            /*-webkit-backdrop-filter: blur(15px);*/
+            /*border: 1px solid rgba(255, 255, 255, 0.1);*/
+            border-radius: 0px;
+            overflow: hidden;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+            filter: grayscale(80%) sepia(20%) hue-rotate(220deg);
+        }
+
+        .market-card:hover {
+            transform: scale(1.02);
+            /*border-color: rgba(255, 255, 255, 0.4);*/
+            filter: grayscale(0%) contrast(1) brightness(1);
+        }
+
+        .market-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            filter: brightness(0.6);
+            border-radius: 5px;
+            z-index:0;
+        }
+        .market-image:hover{
+            
+        }
+        .market-info {
+            padding: 0px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .market-name {
+            font-family: 'Chillax', sans-serif;
+            font-size: 24px;
+            color: #F8F9FA;
+            margin-top: -50px;
+            z-index: 2;
+        }
+
+        .market-detail {
+            font-family: 'Lexend', sans-serif;
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.5);
+            line-height: 1.4;
+            min-height: 40px;
+            margin-top:-30px;
+        }
+
+        .market-price {
+            font-family: 'Work Sans', sans-serif;
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.8);
+            font-weight: bold;
+        }
+
+        .market-btn {
+            background: transparent;
+            border: none;
+            color: #F8F9FA;
+            padding: 10px;
+            width:100px;
+            font-family: 'Tanker', sans-serif;
+            font-size: 16px;
+            letter-spacing: 2px;
+            cursor: pointer;
+            border-radius: 35px;
+            transition: background 0.3s ease, color 0.3s ease;
+            margin-left: 180px;
+            margin-top:-40px;
+        }
+
+        .market-btn:hover {
+            background: rgba(255, 255, 255, 0.9);
+            color: #050510;
+        }
+
+        .transaction-zone {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 80px;
+            width: 100%;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 80px;
+            margin-top: 60px;
+        }
+
+        .cart-panel, .checkout-panel, .history-zone {
+            background: transparent;
+            border: none;
+            border-radius: 0;
+            padding: 0;
+        }
+
+        .panel-title {
+            font-family: 'Melodrama', serif;
+            font-size: 58px;
+            letter-spacing: 0px;
+            color: #F8F9FA;
+            margin-bottom: 50px;
+            border-bottom: none;
+            padding-bottom: 0;
+            font-weight: 400;
+        }
+
+        .cart-list {
+            display: flex;
+            flex-direction: column;
+            min-height: 100px;
+        }
+
+        .cart-row {
+            display: flex;
+            justify-content: space-between;
+            font-family: 'Lexend', sans-serif;
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 16px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 24px 0;
+            
+            letter-spacing: 2px;
+        }
+
+        .cart-total-text {
+            font-family: 'Melodrama', serif;
+            font-size: 52px;
+            color: #F8F9FA;
+            text-align: left;
+            margin-top: 50px;
+            font-weight: 400;
+        }
+
+        .checkout-input {
+            width: 100%;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            color: #F8F9FA;
+            padding: 10px 0;
+            border-radius: 0;
+            font-family: 'Lexend', sans-serif;
+            font-size: 14px;
+            
+            letter-spacing: 3px;
+            margin-bottom: 50px;
+            outline: none;
+            transition: border-color 0.4s ease;
+        }
+
+        .checkout-input::placeholder {
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        .checkout-input:focus {
+            border-bottom-color: #F8F9FA;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            background: transparent;
+            color: #F8F9FA;
+            border: none;
+            padding: 14px;
+            font-family: 'Tangerine', sans-serif;
+            font-size: 44px;
+            
+            
+            border-radius: 0;
+            cursor: pointer;
+            transition: all 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+            margin-top: 20px;
+        }
+
+        .checkout-btn:hover {
+            background: #F8F9FA;
+            color: #050510;
+            border-color: #F8F9FA;
+        }
+
+        .history-zone {
+            margin-top: 80px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 80px;
+        }
+
+        .history-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 40px;
+        }
+
+        .history-card {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 0;
+            transition: border-color 0.4s ease;
+        }
+
+        .history-card:hover {
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .history-date {
+            font-family: 'Satoshi', sans-serif;
+            color: rgba(255, 255, 255, 0.4);
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 24px;
+        }
+
+        .history-items {
+            font-family: 'Chillax', sans-serif;
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 18px;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+
+        .history-total {
+            font-family: 'Melodrama', serif;
+            color: #F8F9FA;
+            font-size: 36px;
+        }
+
+        .purge-btn {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(209, 29, 39, 0.5);
+            color: #D11D27;
+            padding: 5px 0;
+            font-family: 'Satoshi', sans-serif;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            cursor: pointer;
+            margin-top: 60px;
+            transition: all 0.3s ease;
+        }
+
+        .purge-btn:hover {
+            color: #ff3b47;
+            border-bottom-color: #ff3b47;
+        }
     </style>
 </head>
 <body>
 
 <div class="carousel-wrapper">
     <div class="carousel-bg active" style="
-        
-        background-image: 
+
+        background-image:
             url('assets/images/kkr-bg-color.png')">
     </div>
 
     <div class="carousel-bg" style="
-        
+
         background-image: url('./assets/images/csk bg pattern.png')
             ">
     </div>
 
     <div class="carousel-bg" style="
-        
+
         background-image: url('./assets/images/rcb bg final.png');
             ">
     </div>
 
     <div class="carousel-bg" style="
-        background-color: #041530; 
-        background-image: 
+        background-color: #041530;
+        background-image:
             radial-gradient(circle at 10% 40%, #004BA0 0%, transparent 50%),
             radial-gradient(circle at 90% 60%, #D3A751 0%, transparent 50%),
             radial-gradient(circle at 60% 10%, #4DA1FF 0%, transparent 60%);">
     </div>
 
     <div class="carousel-bg" style="
-        background-color: #0D0D0D; 
-        background-image: 
+        background-color: #0D0D0D;
+        background-image:
             radial-gradient(circle at 30% 80%, #D11D27 0%, transparent 50%),
             radial-gradient(circle at 70% 30%, #FDB927 0%, transparent 50%),
             radial-gradient(circle at 20% 20%, #FFFFFF 0%, transparent 40%);">
     </div>
 
     <div class="carousel-bg" style="
-        background-color: #0A1128; 
-        background-image: 
+        background-color: #0A1128;
+        background-image:
             radial-gradient(circle at 80% 20%, #EA3A85 0%, transparent 50%),
             radial-gradient(circle at 20% 70%, #54C6EB 0%, transparent 50%),
             radial-gradient(circle at 50% 50%, #0077C8 0%, transparent 60%);">
     </div>
 
     <div class="carousel-bg" style="
-        background-color: #110D0A; 
-        background-image: 
+        background-color: #110D0A;
+        background-image:
             radial-gradient(circle at 20% 50%, #FF6B00 0%, transparent 50%),
             radial-gradient(circle at 80% 50%, #FFD700 0%, transparent 50%),
             radial-gradient(circle at 50% 90%, #FFFFFF 0%, transparent 40%);">
@@ -1405,8 +1967,8 @@
         <div class="paint-logo"></div>
         <div class="big-text-upper">2nd Most Watched League Worldwide</div>
     </div>
-    
-    
+
+
     <div class="Hero-section-info-main">
         <div class="info-nain active">
             <div class="info-title"> Eden Echo</div>
@@ -1443,13 +2005,13 @@
             <div class="info-info">Age is just a Myth. We wait, we take it slow and eventually grab what's ours. Yellow bleeds deep</div>
         </div>
     </div>
-    
+
 </div>
 <div class="navbar">
     <div class="website-name"></div>
     <div class="navbar-sections">
         <div class="navbar-section-name" id="nav-home">MENU</div>
-        
+
     </div>
 </div>
 <div class="menu-container">
@@ -1477,12 +2039,12 @@
 <div class="sections" id="sec-two">
     <div class="sec-two-bg"></div>
     <div class="intro-line"></div>
-    
+
     <div class="reveal-container">
         <div class="reveal-text" id="team-intro">But let us Introduce the forgotten Champions, the one and only</div>
         <div class="reveal-text" id="team-name-big">Deccan Chargers</div>
     </div>
-    
+
     <div class="main-intro-text-container">
         <div class="main-text-wrapper">
         <div class="main-intro-logo">
@@ -1499,7 +2061,7 @@
         </div>
         <div class="main-intro-text">
             <div id="main-intro-text-heading" class="reveal-text">Original UnderDogs</div>
-            <div id="main-intro-text-description" class="reveal-text">You cannot talk about the tournament's history without mentioning the Deccan Chargers. After finishing dead last in the inaugural season, 
+            <div id="main-intro-text-description" class="reveal-text">You cannot talk about the tournament's history without mentioning the Deccan Chargers. After finishing dead last in the inaugural season,
                 their 2009 title run remains one of the sport's greatest comeback stories.
                 Under Adam Gilchrist, they stripped away the pressure and just played fearless cricket. The franchise and the charging bull logo might be gone, but their legacy of aggressive,
                 underdog dominance is permanent. They were, in every sense of the world, the original underdogs.</div>
@@ -1514,7 +2076,7 @@
         <div class="info-for-plate1" style="opacity: 1">
             <div class="info-for-plate1-left">
                 <div class="info-for-plate1-left-heading">Adam Gilchrist</div>
-                <div class="info-for-plate1-left-description">Gilly wasn't just our captain; he was the guy who made us believe we weren't a complete joke after that disastrous first season. 
+                <div class="info-for-plate1-left-description">Gilly wasn't just our captain; he was the guy who made us believe we weren't a complete joke after that disastrous first season.
                     I still get chills thinking about his 85 off 35 in the semi-final—it was pure,
                     violent ball-striking that completely shattered Delhi's spirit. He didn't just wear the jersey;
                     he completely redefined what it meant to be a Charger. Every time he stepped out to open the innings,
@@ -1531,7 +2093,7 @@
         <div class="info-for-plate2">
             <div class="info-for-plate1-left">
                 <div class="info-for-plate1-left-heading">Rohit Sharma</div>
-                <div class="info-for-plate1-left-description">Before the 'Hitman' legacy, there was the 21-year-old prodigy in dark blue and silver. While the spotlight often hit the 
+                <div class="info-for-plate1-left-description">Before the 'Hitman' legacy, there was the 21-year-old prodigy in dark blue and silver. While the spotlight often hit the
                     international heavyweights, real fans knew Rohit was the actual clutch engine of our 2009 title run. He was fearless in the middle order, anchoring brutal collapses and accelerating
                     with an effortless elegance that felt lightyears ahead of his age. And nobody will ever forget the sheer, unadulterated madness of him taking a hat-trick against Mumbai with figures of 4 for 6.
                     That raw, chaotic Deccan Chargers era of Rohit was a completely different breed of magic.</div>
@@ -1549,7 +2111,7 @@
                 <div class="info-for-plate1-left-heading">Dale Steyn</div>
                 <div class="info-for-plate1-left-description">If you didn't watch Steyn steaming in wearing that dark blue jersey, you missed out on the most terrifying fast bowling in T20 history. He wasn't just bowling fast; he was ripping through batting
                     lineups with an aggression that made you genuinely fear for the guy holding the bat.
-                    His economy rate was ridiculously low because absolutely nobody dared to attack him when he hit that 145 km/h mark on the speed gun. 
+                    His economy rate was ridiculously low because absolutely nobody dared to attack him when he hit that 145 km/h mark on the speed gun.
                     Every single wicket he took came with that iconic, vein-popping roar that hyped up the entire stadium and the TV audience. He was the absolute spearhead of our attack, a relentless machine that never gave the opposition a single inch to breathe.</div>
             </div>
             <div class="info-for-plate1-right">
@@ -1563,7 +2125,7 @@
         <div class="info-for-plate4">
             <div class="info-for-plate1-left">
                 <div class="info-for-plate1-left-heading">Andrew Symonds</div>
-                <div class="info-for-plate1-left-description">Roy was the ultimate powerhouse, the kind of player who could single-handedly bully an entire team into submission with sheer brute force. That 117 not out he smashed in the very first season is still permanently burned into my 
+                <div class="info-for-plate1-left-description">Roy was the ultimate powerhouse, the kind of player who could single-handedly bully an entire team into submission with sheer brute force. That 117 not out he smashed in the very first season is still permanently burned into my
                     brain as one of the most dominant IPL centuries ever. He was the complete package—he would destroy spinners out of the park, bowl those heavy overs when we desperately needed a breakthrough, and throw himself around the field like his life depended on it. </div>
             </div>
             <div class="info-for-plate1-right">
@@ -1574,7 +2136,7 @@
                 <div class="info-for-plate1-right-description">1.3 <span class="info-for-plate1-left-description-light">million dollars in</span> Cost</div>
             </div>
         </div>
-        
+
     </div>
     <div class="matrix-anchor">
         <div class="focal-vector vec-y-top"></div>
@@ -1586,17 +2148,17 @@
 </div>
 <div class='sections' id="sec-four">
     <div class="sec-four-bg"></div>
-    
-        
+
+
     </div>
 <div class="sec4-blur-overlay" id="sec4-blur-overlay">
 </div>
-<div class="sec4-blur-overlay-content" id="sec4-blur-overlay-content"> 
-    <div style="text-align: justify"> 
+<div class="sec4-blur-overlay-content" id="sec4-blur-overlay-content">
+    <div style="text-align: justify">
         <div class="sec4-blur-overlay-heading">2008-2012 Run</div>
-        <div class="sec4-blur-overlay-description">Being a Deccan Chargers fan was an absolute, unhinged emotional rollercoaster. In a league quickly dominated by polished corporate giants, we were the chaotic wildcard—the pure embodiment of the underdog. 
-            We could smash 200 runs or get completely bowled out for 80, and that unpredictable violence was the beauty of it. When "Go Chargers, Go!" blasted through the stadium, it felt like a literal declaration of war. They gave us terrifying fast bowling, 
-            arrogantly destructive batting, and the sport's greatest comeback story. The franchise may be legally erased today, but the charging bull's legacy is permanently burned into the IPL's soul. 
+        <div class="sec4-blur-overlay-description">Being a Deccan Chargers fan was an absolute, unhinged emotional rollercoaster. In a league quickly dominated by polished corporate giants, we were the chaotic wildcard—the pure embodiment of the underdog.
+            We could smash 200 runs or get completely bowled out for 80, and that unpredictable violence was the beauty of it. When "Go Chargers, Go!" blasted through the stadium, it felt like a literal declaration of war. They gave us terrifying fast bowling,
+            arrogantly destructive batting, and the sport's greatest comeback story. The franchise may be legally erased today, but the charging bull's legacy is permanently burned into the IPL's soul.
             They proved that absolute chaos wins championships.</div>
     </div>
 </div>
@@ -1612,7 +2174,7 @@
 
         <div class="player-left">
             <div class="player-name reveal-text">Herschelle </br>Gibbs</div>
-            
+
         </div>
 
         <div class="performance-right reveal-text">
@@ -1804,10 +2366,10 @@
         <div class="sec4-blur-overlay-heading" style="text-align: left;">Not a Ground, but a Base</div>
         <div class="sec4-blur-overlay-description">The Rajiv Gandhi International Cricket Stadium in Hyderabad wasn't just a home ground for the Deccan Chargers; it was the absolute epicenter of their chaotic reign.
             Sprawling across 16 acres with a massive capacity of over 38,000 screaming fans,
-            the stadium's pitch was notoriously flat, 
+            the stadium's pitch was notoriously flat,
             effectively serving as an asphalt highway for power-hitters like Adam Gilchrist and Andrew Symonds to ruthlessly dismantle opposition bowlers. It was an intimidating fortress characterized by its sweeping, continuous spectator
-            stands that amplified the deafening roar of the 
-            crowd whenever the Chargers went on the offensive. While the franchise itself may be legally erased from the history books, the sheer volume of aggressive, unapologetic T20 cricket played within those massive circular walls 
+            stands that amplified the deafening roar of the
+            crowd whenever the Chargers went on the offensive. While the franchise itself may be legally erased from the history books, the sheer volume of aggressive, unapologetic T20 cricket played within those massive circular walls
             permanently cemented the stadium's legacy as the spiritual home of the original underdogs.</div>
     </div>
 </div>
@@ -1818,7 +2380,7 @@
         <div class="reveal-text" id="parting-words1">We are</div>
         <div class="reveal-text" id="parting-words2">Gone</div>
         <div class="reveal-text" id="parting-words3">But Not
-           
+
         </div>
             <div class="forgotten-container">
                 <div class="parting-line"></div>
@@ -1835,6 +2397,69 @@
         <img src="./assets/images/Carousel-bg/ipl-deccan-chargers-logo.png" class="dc-logo-img" alt="Deccan Chargers">
     </div>
 </div>
+
+<div class="sections" id="sec-ten">
+    <div class="sec-ten-bg"></div>
+
+    <div class="players-header-container">
+        <div class="players-heading">The Dressing Room</div>
+        <div class="players-heading-line"></div>
+    </div>
+    <br><br>
+<br>
+    <div class="search-filter-container">
+        <input type="text" id="player-search" placeholder=" Search players...">
+        <select id="player-role-filter">
+            <option value="all">All Roles</option>
+            <option value="Batter">Batter</option>
+            <option value="Bowler">Bowler</option>
+            <option value="All-Rounder">All-Rounder</option>
+            <option value="Wicketkeeper">Wicketkeeper</option>
+        </select>
+    </div>
+
+    <div id="dynamic-players-container" class="players-grid">
+        <div class="loading-text">Fetching data... wait patiently</div>
+    </div>
+
+</div>
+
+
+<div class="sections" id="sec-eleven">
+    <div class="sec-eleven-bg"></div>
+
+    <div class="eleven-wrapper">
+        <div class="eleven-heading">The UnderWorld</div>
+        <div class="eleven-heading-line"></div>
+
+        <div id="storefront-container" class="store-grid"></div>
+
+        <div class="transaction-zone">
+            <div class="cart-panel">
+                <h3 class="panel-title">Cart Items</h3>
+                <div id="cart-items" class="cart-list"></div>
+                <h4 id="cart-total" class="cart-total-text">Total: ₹0</h4>
+            </div>
+
+            <div class="checkout-panel">
+                <h3 class="panel-title">Authorization</h3>
+                <input type="text" id="checkout-name" class="checkout-input" placeholder="Your Name">
+                <input type="email" id="checkout-email" class="checkout-input" placeholder="Your Email">
+                <button class="checkout-btn" onclick="checkoutOrder()">Place Order</button>
+            </div>
+        </div>
+
+        <div class="history-zone">
+            <h3 class="panel-title">Archived Transfers</h3>
+            <div id="past-orders-list" class="history-list"></div>
+            <button class="purge-btn" onclick="purgeArchives()">Delete All Archives</button>
+        </div>
+    </div>
+    <br>
+    <br> <br>
+</div>
+
+
 <div class="sections" id="sec-nine">
     <div id="sec-nine-bg"></div>
 
@@ -1911,7 +2536,8 @@
 <div id="loader-matrix">
     <div class="loader-text">Loading...</div>
 </div>
-
+<script src="Players-search-filter.js"></script>
+<script src="productsPage.js"></script>
 <canvas></canvas>
 </body>
 </html>

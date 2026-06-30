@@ -1,0 +1,58 @@
+[
+  {
+    "id": "c1",
+    "name": "Home Jersey",
+    "detail": "The iconic 2009 championship dark blue match kit.",
+    "price": 3500,
+    "image": "https://picsum.photos/seed/abyss/400/400"
+  },
+  {
+    "id": "c2",
+    "name": "Away Jersey",
+    "detail": "Classic silver alternative uniform from the inaugural season.",
+    "price": 3000,
+    "image": "https://picsum.photos/seed/plasma/400/400"
+  },
+  {
+    "id": "c3",
+    "name": "Signed Bat",
+    "detail": "Premium English willow autographed by Adam Gilchrist himself.",
+    "price": 25000,
+    "image": "https://picsum.photos/seed/void/400/400"
+  },
+  {
+    "id": "c4",
+    "name": "Match Ball",
+    "detail": "Authentic leather cricket ball used during the 2009 final.",
+    "price": 15000,
+    "image": "https://picsum.photos/seed/neon/400/400"
+  },
+  {
+    "id": "c5",
+    "name": "Training Cap",
+    "detail": "Official player-issue headwear featuring the charging bull crest.",
+    "price": 1200,
+    "image": "https://picsum.photos/seed/aether/400/400"
+  },
+  {
+    "id": "c6",
+    "name": "Kit Bag",
+    "detail": "Heavy-duty equipment carrier used by the actual squad.",
+    "price": 8500,
+    "image": "https://picsum.photos/seed/quantum/400/400"
+  },
+  {
+    "id": "c7",
+    "name": "Fan Scarf",
+    "detail": "Vintage woolen winter scarf for the die-hard supporters.",
+    "price": 800,
+    "image": "https://picsum.photos/seed/flux/400/400"
+  },
+  {
+    "id": "c8",
+    "name": "Framed Ticket",
+    "detail": "Original ticket stub from the legendary Johannesburg final.",
+    "price": 4500,
+    "image": "https://picsum.photos/seed/dark/400/400"
+  }
+]

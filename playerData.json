@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "name": "Adam Gilchrist",
+    "role": "Wicketkeeper",
+    "yearsPlayed": "2008-2010",
+    "stats": "48 Matches | 1289 Runs | 109* HS",
+    "image": "https://picsum.photos/seed/dc1/400/400"
+  },
+  {
+    "id": 2,
+    "name": "Rohit Sharma",
+    "role": "Batter",
+    "yearsPlayed": "2008-2010",
+    "stats": "45 Matches | 1170 Runs | 14 Wickets",
+    "image": "https://picsum.photos/seed/dc2/400/400"
+  },
+  {
+    "id": 3,
+    "name": "Andrew Symonds",
+    "role": "All-Rounder",
+    "yearsPlayed": "2008-2010",
+    "stats": "39 Matches | 849 Runs | 19 Wickets",
+    "image": "https://picsum.photos/seed/dc3/400/400"
+  },
+  {
+    "id": 4,
+    "name": "Herschelle Gibbs",
+    "role": "Batter",
+    "yearsPlayed": "2008-2010",
+    "stats": "33 Matches | 805 Runs | 69* HS",
+    "image": "https://picsum.photos/seed/dc4/400/400"
+  },
+  {
+    "id": 5,
+    "name": "R.P. Singh",
+    "role": "Bowler",
+    "yearsPlayed": "2008-2010",
+    "stats": "44 Matches | 54 Wickets | 4/22 BBI",
+    "image": "https://picsum.photos/seed/dc5/400/400"
+  },
+  {
+    "id": 6,
+    "name": "Pragyan Ojha",
+    "role": "Bowler",
+    "yearsPlayed": "2008-2011",
+    "stats": "54 Matches | 60 Wickets | 3/21 BBI",
+    "image": "https://picsum.photos/seed/dc6/400/400"
+  },
+  {
+    "id": 7,
+    "name": "Dale Steyn",
+    "role": "Bowler",
+    "yearsPlayed": "2011-2012",
+    "stats": "43 Matches | 43 Wickets | 3/12 BBI",
+    "image": "https://picsum.photos/seed/dc7/400/400"
+  },
+  {
+    "id": 8,
+    "name": "Amit Mishra",
+    "role": "Bowler",
+    "yearsPlayed": "2011-2012",
+    "stats": "28 Matches | 32 Wickets | 4/9 BBI",
+    "image": "https://picsum.photos/seed/dc8/400/400"
+  },
+  {
+    "id": 9,
+    "name": "Shikhar Dhawan",
+    "role": "Batter",
+    "yearsPlayed": "2011-2012",
+    "stats": "29 Matches | 969 Runs | 95* HS",
+    "image": "https://picsum.photos/seed/dc9/400/400"
+  },
+  {
+    "id": 10,
+    "name": "Kumar Sangakkara",
+    "role": "Wicketkeeper",
+    "yearsPlayed": "2011-2012",
+    "stats": "25 Matches | 600 Runs | 82 HS",
+    "image": "https://picsum.photos/seed/dc10/400/400"
+  },
+  {
+    "id": 11,
+    "name": "VVS Laxman",
+    "role": "Batter",
+    "yearsPlayed": "2008-2010",
+    "stats": "19 Matches | 281 Runs | 52 HS",
+    "image": "https://picsum.photos/seed/dc11/400/400"
+  },
+  {
+    "id": 12,
+    "name": "Shahid Afridi",
+    "role": "All-Rounder",
+    "yearsPlayed": "2008",
+    "stats": "10 Matches | 81 Runs | 9 Wickets",
+    "image": "https://picsum.photos/seed/dc12/400/400"
+  },
+  {
+    "id": 13,
+    "name": "Cameron White",
+    "role": "Batter",
+    "yearsPlayed": "2011-2012",
+    "stats": "32 Matches | 754 Runs | 78 HS",
+    "image": "https://picsum.photos/seed/dc13/400/400"
+  },
+  {
+    "id": 14,
+    "name": "JP Duminy",
+    "role": "All-Rounder",
+    "yearsPlayed": "2011-2012",
+    "stats": "19 Matches | 449 Runs | 74 HS",
+    "image": "https://picsum.photos/seed/dc14/400/400"
+  },
+  {
+    "id": 15,
+    "name": "Ryan Harris",
+    "role": "Bowler",
+    "yearsPlayed": "2009-2010",
+    "stats": "16 Matches | 20 Wickets | 3/18 BBI",
+    "image": "https://picsum.photos/seed/dc15/400/400"
+  },
+  {
+    "id": 16,
+    "name": "Fidel Edwards",
+    "role": "Bowler",
+    "yearsPlayed": "2009",
+    "stats": "8 Matches | 8 Wickets | 3/32 BBI",
+    "image": "https://picsum.photos/seed/dc16/400/400"
+  },
+  {
+    "id": 17,
+    "name": "Dan Christian",
+    "role": "All-Rounder",
+    "yearsPlayed": "2011-2012",
+    "stats": "21 Matches | 335 Runs | 19 Wickets",
+    "image": "https://picsum.photos/seed/dc17/400/400"
+  },
+  {
+    "id": 18,
+    "name": "Chaminda Vaas",
+    "role": "Bowler",
+    "yearsPlayed": "2008-2010",
+    "stats": "13 Matches | 18 Wickets | 2/11 BBI",
+    "image": "https://picsum.photos/seed/dc18/400/400"
+  },
+  {
+    "id": 19,
+    "name": "Manpreet Gony",
+    "role": "Bowler",
+    "yearsPlayed": "2011-2012",
+    "stats": "9 Matches | 7 Wickets | 3/31 BBI",
+    "image": "https://picsum.photos/seed/dc19/400/400"
+  },
+  {
+    "id": 20,
+    "name": "Parthiv Patel",
+    "role": "Wicketkeeper",
+    "yearsPlayed": "2012",
+    "stats": "14 Matches | 194 Runs | 45 HS",
+    "image": "https://picsum.photos/seed/dc20/400/400"
+  },
+  {
+    "id": 21,
+    "name": "Dwaraka Ravi Teja",
+    "role": "Batter",
+    "yearsPlayed": "2008-2012",
+    "stats": "30 Matches | 361 Runs | 60 HS",
+    "image": "https://picsum.photos/seed/dc21/400/400"
+  }
+]
